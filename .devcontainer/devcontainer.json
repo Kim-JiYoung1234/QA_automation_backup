@@ -1,0 +1,15 @@
+{
+    "name": "python PyQt6 with noVNC",
+    "image": "mcr.microsoft.com/devcontainers/python:3.11",
+    "features": {
+        "ghcr.io/devcontainers/features/desktop-lite:1": {}
+    },
+    "forwardPosts": [6080],
+    "portsAttriutes": {
+        "6080": {
+            "label": "desktop (noVNC)",
+            "onAutoForward": "openBrowser"
+        }
+    },
+    "postCreateCommand": "sudo apt-get update && sudo apt-get install -y libgl1 libegl1 libxkbcommon-x11-0 libdbus-1-3 && pip install PyQt6"
+}
